@@ -1,0 +1,7 @@
+*.apk
+*.aab
+*.so
+*.jks
+*.keystore
+__pycache__/
+work/
