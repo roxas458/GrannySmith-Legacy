@@ -1,0 +1,3 @@
+# 0.1.0 experimental build 01
+
+APKTool 3.0.3 and JADX 1.5.7 decoded the supplied modified APK. Android Build Tools 35 and Java 21 were used to rebuild, align and sign it. Changes: target SDK 26 to 28 in apktool.yml; explicit exported=true on the two existing intent-filter activities. No Java or native engine patches, no licensing changes. Existing launcher retained. zipalign -c -P 16 4 and apksigner verify succeeded (v1/v2/v3). This does not establish runtime compatibility or 16 KiB runtime safety. Device testing pending; no ADB available. Original game files and signing keys are not committed. The supplied APK is a third-party modified build of unknown provenance; a legitimate clean source is preferred for further testing.
